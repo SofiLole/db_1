@@ -1,0 +1,5 @@
+"transaction_id,account_id,date,amount,type
+1001,101,2025-10-01,1200,debit
+1002,102,2025-10-02,500,credit
+1003,103,2025-10-03,300,debit
+1004,104,2025-10-04,700,credit"
